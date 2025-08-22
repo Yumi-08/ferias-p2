@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 50px;
+     background-color:rgb(151, 194, 255);
+     color:rgb(22, 104, 175);
+
+
+}
+.nome{
+    text-align:left;
+    font-size: 30px;
+}
